@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 146" fill="none">
+<ellipse cx="107" cy="127" rx="77" ry="7" fill="#dcd4fa"/>
+<path d="M40 112 28 47Q26 37 36 37L73 35Q78 35 83 42L89 48 161 43Q171 43 171 53L177 115Z" fill="#eda334"/>
+<g transform="rotate(-13 87 78)">
+<rect x="54" y="22" width="73" height="93" rx="8" fill="#fff" stroke="#302557" stroke-width="2"/>
+<path d="M66 22h17v33l-8.5-6L66 55Z" fill="#ff805f"/>
+<path d="M67 66h45m-45 9h36" stroke="#dad4ee" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g transform="rotate(10 133 61)">
+<rect x="97" y="13" width="67" height="93" rx="8" fill="#fff" stroke="#302557" stroke-width="2"/>
+<path d="M109 13h19v35l-9.5-7-9.5 7Z" fill="#7054df"/>
+<path d="M110 59h40m-40 9h31" stroke="#dad4ee" stroke-width="4" stroke-linecap="round"/>
+</g>
+<path d="M40 116 34 80Q32 71 42 70L179 61Q188 60 185 70L174 115Q172 124 164 124L51 126Q42 126 40 116" fill="#ffca52" stroke="#342459" stroke-width="2.5"/>
+<path d="M41 76 179 67" stroke="#ffe999" stroke-width="4" stroke-linecap="round"/>
+<path d="M95 94h26" stroke="#865113" stroke-width="5" stroke-linecap="round"/>
+<path d="M17 14v21M7 24h21M185 21v15m-7-8h15" stroke="#7252da" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

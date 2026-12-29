@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Sparemarks – Duplicate Bookmark Finder",
+  "version": "1.0.0",
+  "description": "Find duplicate bookmarks, keep one per folder and move extras to a visible archive. Undo moves without deleting a single link.",
+  "minimum_chrome_version": "134",
+  "permissions": ["bookmarks"],
+  "action": { "default_title": "Review duplicate bookmarks" },
+  "background": { "service_worker": "worker.js" },
+  "icons": { "16": "16.png", "32": "32.png", "48": "48.png", "128": "128.png" },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+  }
+}

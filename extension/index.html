@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sparemarks · Duplicate bookmark finder</title>
+<link rel="icon" href="32.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<div id="demo" hidden>Interactive demo · Sample bookmarks only <a href="https://github.com/shresth-soni/sparemarks/releases/latest">Get the extension ↗</a></div>
+<header><div class="wrap">
+  <img src="48.png" width="34" height="34" alt=""><strong>Sparemarks</strong>
+  <nav>
+    <button id="undo"><svg viewBox="0 0 24 24"><path d="M9 5 3 11l6 6M4 11h11a6 6 0 0 1 0 12" transform="translate(0 -2)"/></svg>Undo last move</button>
+    <button id="help" aria-label="How it works"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2c-1 1-2 1-2 3M12 17h.01"/></svg>Help</button>
+  </nav>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <div><h1 id="headline">Checking bookmarks…</h1><p id="summary"></p></div>
+    <img src="folder.svg" alt="" width="210" height="146">
+  </section>
+  <div class="tools">
+    <div class="segment" aria-label="Match scope" role="group">
+      <button id="same" aria-pressed="true">Same folder</button>
+      <button id="all" aria-pressed="false">Across folders</button>
+    </div>
+    <label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg><input type="search" id="search" placeholder="Search titles, URLs or folders" aria-label="Filter groups by title, URL or folder"></label>
+    <button id="refresh" title="Scan again" aria-label="Scan again"><svg viewBox="0 0 24 24"><path d="M20 9a8.5 8.5 0 1 0 0 6M20 3v6h-6"/></svg></button>
+  </div>
+  <p id="notice" role="status" hidden></p>
+  <section class="list" aria-label="Duplicate groups">
+    <div class="row labels"><input type="checkbox" id="select" aria-label="Select all matching groups"><span id="label">Bookmark</span><span>Keep in</span><span>Extras</span></div>
+    <div id="results"></div>
+    <button id="more" hidden>Show more</button>
+  </section>
+  <p class="foot">Only exact web addresses match. <button id="learn">How does this work?</button></p>
+</main>
+<div id="tray" hidden>
+ <div><b id="count"></b><span id="hint">One copy stays in each folder.</span></div>
+ <button id="review"><svg viewBox="0 0 24 24"><path d="M3 4h18v5H3zM5 9v11h14V9M10 13h4"/></svg>Review move</button>
+</div>
+<dialog id="dialog" aria-labelledby="title">
+  <h2 id="title"></h2><div id="message"></div>
+  <div class="actions"><button id="cancel">Cancel</button><button id="confirm">Move</button></div>
+</dialog>
+</body>
+</html>
